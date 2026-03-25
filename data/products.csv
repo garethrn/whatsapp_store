@@ -1,0 +1,11 @@
+sku,name,description,price,stock,image_url,aliases
+APPLE-001,Red Apple,"Fresh crisp red apple",5.99,100,,"apple,apples,red apple,fuji"
+BANANA-001,Banana,"Ripe yellow banana",2.49,150,,"banana,bananas,yellow banana"
+MILK-2L,Full Cream Milk 2L,"Fresh full cream milk 2 litre",28.99,60,,"milk,full cream,2 litre milk,2l milk"
+BREAD-WH,White Bread 700g,"Sliced white bread loaf",18.49,80,,"bread,white bread,loaf"
+EGGS-12,Free Range Eggs x12,"Dozen free range eggs",54.99,45,,"eggs,dozen eggs,12 eggs,free range eggs"
+CHEESE-CH,Cheddar Cheese 400g,"Mature cheddar cheese block",69.99,30,,"cheese,cheddar,cheddar cheese"
+COFFEE-IN,Instant Coffee 200g,"Rich instant coffee granules",89.99,50,,"coffee,instant coffee,nescafe"
+SUGAR-1K,White Sugar 1kg,"Refined white sugar",19.99,90,,"sugar,1kg sugar,white sugar"
+RICE-2K,Long Grain Rice 2kg,"Premium long grain white rice",39.99,70,,"rice,2kg rice,long grain rice"
+BUTTER-SL,Salted Butter 500g,"Creamy salted butter",49.99,55,,"butter,salted butter"

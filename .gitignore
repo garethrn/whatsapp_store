@@ -1,0 +1,4 @@
+node_modules/
+data/store.db
+data/*.db
+.env
